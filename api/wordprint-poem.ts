@@ -9,7 +9,7 @@ import {
   type FoundPoemResponse,
   type IndexedWord,
   type PoemUsage,
-} from '../src/engine/wordprintPoem';
+} from '../src/engine/wordprintPoem.js';
 
 declare const process: { env?: Record<string, string | undefined> };
 
